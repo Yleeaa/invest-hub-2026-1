@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27 11:53",
+  "updated_at": "2026-11-28 11:39",
   "count": 20,
   "funds": [
     {
@@ -102,6 +102,15 @@
       "next_open_day": "NaT"
     },
     {
+      "code": "000834",
+      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "purchase_status": "限大额",
+      "redeem_status": "开放赎回",
+      "daily_limit_raw": "5.0",
+      "daily_limit": 5.0,
+      "next_open_day": "NaT"
+    },
+    {
       "code": "019441",
       "name": "万家纳斯达克100指数发起式(QDII)A",
       "purchase_status": "限大额",
@@ -117,15 +126,6 @@
       "redeem_status": "开放赎回",
       "daily_limit_raw": "5.0",
       "daily_limit": 5.0,
-      "next_open_day": "NaT"
-    },
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "purchase_status": "限大额",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "10.0",
-      "daily_limit": 10.0,
       "next_open_day": "NaT"
     },
     {
