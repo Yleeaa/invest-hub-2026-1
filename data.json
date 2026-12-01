@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 11:03",
-  "count": 20,
+  "updated_at": "2026-12-01 18:19",
+  "count": 19,
   "funds": [
     {
       "code": "040046",
@@ -23,15 +23,6 @@
     {
       "code": "019547",
       "name": "招商纳斯达克100ETF发起式联接(QDII)A",
-      "purchase_status": "暂停申购",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "10.0",
-      "daily_limit": 10.0,
-      "next_open_day": "NaT"
-    },
-    {
-      "code": "161130",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
       "purchase_status": "暂停申购",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "10.0",
