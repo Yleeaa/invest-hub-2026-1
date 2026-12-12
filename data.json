@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 19:17",
+  "updated_at": "2026-12-12 19:39",
   "count": 20,
   "funds": [
     {
@@ -68,15 +68,6 @@
     {
       "code": "018043",
       "name": "天弘纳斯达克100指数发起(QDII)A",
-      "purchase_status": "暂停申购",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "100.0",
-      "daily_limit": 100.0,
-      "next_open_day": "NaT"
-    },
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100指数",
       "purchase_status": "暂停申购",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "100.0",
@@ -158,6 +149,15 @@
     {
       "code": "019736",
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+      "purchase_status": "限大额",
+      "redeem_status": "开放赎回",
+      "daily_limit_raw": "10.0",
+      "daily_limit": 10.0,
+      "next_open_day": "NaT"
+    },
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数",
       "purchase_status": "限大额",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "10.0",
