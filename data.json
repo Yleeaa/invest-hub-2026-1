@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-17 09:59",
-  "count": 19,
+  "updated_at": "2026-12-18 09:06",
+  "count": 18,
   "funds": [
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A",
+      "purchase_status": "暂停申购",
+      "redeem_status": "开放赎回",
+      "daily_limit_raw": "1.0",
+      "daily_limit": 1.0,
+      "next_open_day": "NaT"
+    },
     {
       "code": "040046",
       "name": "华安纳斯达克100ETF联接(QDII)A",
@@ -102,15 +111,6 @@
       "next_open_day": "NaT"
     },
     {
-      "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "purchase_status": "限大额",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "5.0",
-      "daily_limit": 5.0,
-      "next_open_day": "NaT"
-    },
-    {
       "code": "016452",
       "name": "南方纳斯达克100指数发起(QDII)A",
       "purchase_status": "限大额",
@@ -122,15 +122,6 @@
     {
       "code": "017894",
       "name": "汇添富纳斯达克生物科技ETF发起式联接(QDII)人民币A",
-      "purchase_status": "限大额",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "10.0",
-      "daily_limit": 10.0,
-      "next_open_day": "NaT"
-    },
-    {
-      "code": "019172",
-      "name": "摩根纳斯达克100指数(QDII)人民币A",
       "purchase_status": "限大额",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "10.0",
