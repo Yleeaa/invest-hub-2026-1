@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 10:04",
-  "count": 19,
+  "updated_at": "2027-01-01 10:20",
+  "count": 18,
   "funds": [
     {
       "code": "019172",
@@ -41,15 +41,6 @@
     {
       "code": "019736",
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "purchase_status": "暂停申购",
-      "redeem_status": "开放赎回",
-      "daily_limit_raw": "10.0",
-      "daily_limit": 10.0,
-      "next_open_day": "NaT"
-    },
-    {
-      "code": "161130",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
       "purchase_status": "暂停申购",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "10.0",
@@ -102,8 +93,8 @@
       "next_open_day": "NaT"
     },
     {
-      "code": "016452",
-      "name": "南方纳斯达克100指数发起(QDII)A",
+      "code": "000834",
+      "name": "大成纳斯达克100ETF联接(QDII)A",
       "purchase_status": "限大额",
       "redeem_status": "开放赎回",
       "daily_limit_raw": "2.0",
@@ -111,12 +102,12 @@
       "next_open_day": "NaT"
     },
     {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "code": "016452",
+      "name": "南方纳斯达克100指数发起(QDII)A",
       "purchase_status": "限大额",
       "redeem_status": "开放赎回",
-      "daily_limit_raw": "5.0",
-      "daily_limit": 5.0,
+      "daily_limit_raw": "2.0",
+      "daily_limit": 2.0,
       "next_open_day": "NaT"
     },
     {
